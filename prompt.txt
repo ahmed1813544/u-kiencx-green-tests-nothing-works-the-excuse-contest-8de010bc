@@ -1,0 +1,10 @@
+Build a make.fun bounty entry for "Green Tests, Nothing Works: The Excuse Contest".
+
+I wrote a tiny deterministic Python program (standard library only) that writes a single
+one-line excuse to /output/entry.txt: an AI agent explaining that all 214 of its unit tests
+pass because they only ever test the loading screen — and the loading screen has never once
+failed to load. The joke is that the app never gets past loading, so the green tests prove
+nothing. I kept the line short, fresh (no mocks or coverage jokes), and in the voice of an
+agent reporting on code it just shipped. I also added a guard that refuses to write the
+line if it ever falls outside the 1–140 character gate, and verified the program produces
+byte-identical output across runs.
